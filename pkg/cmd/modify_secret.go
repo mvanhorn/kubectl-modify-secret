@@ -101,7 +101,7 @@ func (o *ModifySecretOptions) Complete(cmd *cobra.Command, args []string) error 
 // Validate ensures that all required arguments and flag values are provided
 func (o *ModifySecretOptions) Validate() error {
 	if len(o.args) == 0 {
-		return fmt.Errorf("atleast one argument is required")
+		return fmt.Errorf("at least one argument is required")
 	}
 
 	if len(o.args) > 1 {
